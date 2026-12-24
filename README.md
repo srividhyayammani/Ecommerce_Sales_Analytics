@@ -1,80 +1,48 @@
-# Ecommerce_Sales_Analytics
-End-to-end E-Commerce Sales Analytics project: Python (cleaning + RFM), SQL (data extraction), Power BI (dashboard &amp; forecasting).
+# E-Commerce Sales Analytics
 
-# 🛒 E-Commerce Sales Analytics Dashboard
+An end-to-end analytics portfolio project designed to study online retail transactions, revenue trends and customer purchasing behaviour using Python, SQL and Power BI.
 
-## 📌 Problem Statement
-E-commerce businesses need to track revenue, orders, and customer behavior to improve sales and retention.  
-This project builds an **end-to-end pipeline**:
-- SQL/Python preprocessing of raw order data
-- Power BI dashboard (Revenue, Customers, Avg. Order Value, Trends)
-- Customer RFM segmentation
+## Business problem
 
----
+An e-commerce team needs a reliable view of revenue, order volume, customer activity and repeat-purchase behaviour. This project is intended to turn transaction-level data into clear business metrics and customer segments.
 
-## 🔧 Tools & Skills
-- **Python** → pandas, matplotlib, scikit-learn (for cleaning + RFM)
-- **SQL** → extracting & transforming raw tables
-- **Power BI** → KPIs, trend analysis, forecasting
+## Planned analysis workflow
 
----
+1. Validate and clean transaction data (dates, quantities, prices, missing values and duplicates).
+2. Use SQL to query transaction and customer-level summaries.
+3. Calculate RFM features:
+   - **Recency:** time since the customer's latest purchase.
+   - **Frequency:** number of distinct purchases.
+   - **Monetary:** total customer spend.
+4. Build Power BI views for revenue, customers, average order value and trends.
+5. Compare customer segments and document reproducible findings.
 
-## 📂 Project Structure
-Ecommerce_Sales_Analytics/
-│── data/ (sample ecommerce dataset)
-│── notebooks/ (Python cleaning + RFM notebook)
-│── sql/ (queries for preprocessing)
-│── powerbi/ (Ecommerce_Dashboard.pbix)
-│── screenshots/ (Dashboard visuals)
-│── README.md
+## Tools
 
+Python (pandas, scikit-learn where applicable), SQL and Power BI.
 
----
+## Dataset
 
-## 📊 Dashboard (Screenshots)
-### Main Dashboard
-![Dashboard Screenshot](screenshots/dashboard_full.png)
+The project draft references the UCI Online Retail dataset. Obtain it from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail) and follow its terms of use. Do not commit private customer data.
 
-**KPIs included**:
-- Total Revenue = `SUM(Amount)`
-- Active Customers = `DISTINCTCOUNT(CustomerID)`
-- Avg Order Value = `SUM(Amount) / COUNTROWS(VALUES(InvoiceNo))`
+## Reproduce the analysis
 
-### Trend with Forecast
-![Revenue Trend](screenshots/revenue_trend.png)
+The repository's original README describes a notebook, SQL scripts, a Power BI report and screenshots. Check the actual files and paths in this repository before running the workflow; the project archive should be extracted into clearly named `data/`, `notebooks/`, `sql/`, `powerbi/` and `screenshots/` folders as the next cleanup step.
 
----
+A reproducible version should document the exact dataset filename, Python environment, SQL engine, notebook execution order and Power BI refresh steps.
 
-## 📈 Key Insights
-- 📦 Revenue trend is **seasonal**, with spikes before festivals.  
-- 👩‍💻 Top 10 customers contribute **X% of total revenue**.  
-- 💳 Avg. Order Value is **₹Y**, higher for repeat customers.  
-- 🎯 RFM shows **Champions** segment has the highest lifetime value.  
+## Results
 
----
+No numeric business results are claimed in this README until the underlying files have been inspected and the calculations rerun. Replace draft placeholders with verified metrics, including the period analysed, number of transactions, revenue definition, customer count and RFM segment rules.
 
-## 🚀 How to Reproduce
-1. Get dataset → [Online Retail Dataset (UCI)](https://archive.ics.uci.edu/ml/datasets/Online+Retail).  
-2. Run preprocessing notebook → outputs `transactions_cleaned.csv`.  
-3. Load CSV into **Power BI** → refresh visuals.  
+## Limitations
 
----
+RFM is a descriptive segmentation method, not a prediction of future customer behaviour. Forecasts and customer lifetime value claims require separately documented methods and validation.
 
-## 📢 Next Enhancements
-- Forecasting in Power BI (Analytics pane).  
-- Bookmarks → "Executive View" vs "Customer View".  
-- Python clustering → integrate into Power BI.  
+## License
 
----
+Add the license that matches the dataset and original project assets before redistributing them.
 
-## 📜 License
-MIT License © 2025 Your Name
+## Author
 
-
-
-
-
-
-
-
-
+Srividhya Yammani
